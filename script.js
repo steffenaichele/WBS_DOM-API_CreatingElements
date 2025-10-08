@@ -46,6 +46,7 @@ navItems.forEach((item) => {
 	setStyle(navItem, "margin-left: 1.5rem;");
 
 	const navLink = document.createElement("a");
+	navLink.href = "#";
 	navLink.innerText = item;
 	setStyle(navLink, "text-decoration: none, color: #333, font-weight: bold");
 
