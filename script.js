@@ -15,7 +15,6 @@ setStyle(
 	header,
 	"background-color: #fff, box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), padding: 1rem 0"
 );
-document.body.appendChild(header);
 
 const nav = document.createElement("nav");
 setStyle(
@@ -61,7 +60,6 @@ setStyle(
 	heroSection,
 	'height: 560px, background: url("https://images.pexels.com/photos/2907301/pexels-photo-2907301.jpeg?auto=compress&cs=tinysrgb&w=640&h=853&dpr=1") no-repeat center center/cover, color: #fff'
 );
-document.body.appendChild(heroSection);
 
 const heroContent = document.createElement("div");
 heroContent.className = "hero-content";
@@ -91,12 +89,8 @@ setStyle(
 );
 heroContent.appendChild(ctaButton);
 
-ctaButton.addEventListener("mouseover", () => {
-	ctaButton.style.backgroundColor = "#555";
-});
-ctaButton.addEventListener("mouseout", () => {
-	ctaButton.style.backgroundColor = "#333";
-});
+ctaButton.addEventListener("mouseover", () => ctaButton.style.backgroundColor = "#555");
+ctaButton.addEventListener("mouseout", () => ctaButton.style.backgroundColor = "#333");
 
 //Footer
 const footer = document.createElement("footer");
@@ -109,4 +103,5 @@ setStyle(
 );
 setStyle(footerText, "color: #777, font-size: 0.9rem");
 footer.appendChild(footerText);
-document.body.appendChild(footer);
+
+document.body.append(header, heroSection, footer);
